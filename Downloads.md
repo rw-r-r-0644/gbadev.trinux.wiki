@@ -1,6 +1,6 @@
 ### HBC Pack
 (25 Sept '13) http://www.mediafire.com/download/7y5ja8d7da2vv0c/Trinux+first+release.zip  
-`This contains the boot.dol and the ppcboot.elf that you can use to run Linux off of an SD card on Wii or Wii U.`  
+_This contains the boot.dol and the ppcboot.elf that you can use to run Linux off of an SD card on Wii or Wii U._  
 
 **details** (see meta.xml as well)
 * ppcboot.elf here is the MINI kernel from the code from this googlecode page
@@ -16,7 +16,7 @@
 ### Miscellaneous Tools
 **ancast image decrypter**  
 http://www.mediafire.com/download/w5h12brbcuyz2hj/ancast+decrypter.zip  
-`This dumps the decrypted part of an ancast image you've renamed to 00000017.app into a dump.bin file and then resets the Wii U console. Run with the "Launch Bootmii" option from HBC.`  
+_This dumps the decrypted part of an ancast image you've renamed to 00000017.app into a dump.bin file and then resets the Wii U console. Run with the "Launch Bootmii" option from HBC._  
 **Dump Mii NAND (NAND dumper)**  
 http://www.mediafire.com/download/tu97z15x94auuzm/Dump+Mii+NAND+v1.2.zip  
-This will dump the Wii/vWii NAND into a nand.bin file in the same format used by BootMii.
+_This will dump the Wii/vWii NAND into a nand.bin file in the same format used by BootMii._
